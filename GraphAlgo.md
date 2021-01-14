@@ -10,6 +10,7 @@
 
 - connected_component- this method Finds the Strongly Connected Component(SCC) that node id1 is a part of.it will return The list of nodes in the SCC. If the graph is None or id1 is not in the graph it will return an empty list []. The function runs in o(E+V)
 
-- connected_components- this method Finds all the Strongly Connected Component(SCC) in the graph. It will return the list of all SCC. If the graph is None the function will return an empty list []. the function runs in o(E+V)
+- connected_components- this method Finds all the Strongly Connected Component(SCC) in the graph. It will return the list of all SCC. If the graph is None the function will return an empty list []. the function runs in o(E+V).
+we used the Kosaraju algorithm for this function. explanations about the algorithm are [here](https://en.wikipedia.org/wiki/Kosaraju%27s_algorithm) on Wikipedia.
 
 plot_graph- this method Plots the graph. If the nodes have a position, the nodes will be placed there. Otherwise, they will be placed in a random but elegant manner.
