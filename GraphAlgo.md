@@ -15,5 +15,5 @@ we used the Kosaraju algorithm for this function. explanations about the algorit
 
 plot_graph- this method Plots the graph. If the nodes have a position, the nodes will be placed there. Otherwise, they will be placed in a random but elegant manner.
 ### examples:
-![](https://github.com/Gil4747/Ex3_OOp/issues/2#issue-786363762)
-![](https://github.com/Gil4747/Ex3_OOp/issues/3#issue-786363983)
+![](https://user-images.githubusercontent.com/57614822/104653120-cd1ff580-56c2-11eb-8287-72be3bd354e8.jpeg)
+![](https://user-images.githubusercontent.com/57614822/104653155-db6e1180-56c2-11eb-9c1c-224622c918f0.jpeg)
